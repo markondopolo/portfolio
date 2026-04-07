@@ -1,7 +1,7 @@
 #Marko Korovin Portfolio
 
 ## Projects:
-### Cloud Native Backend - Polar Booksop
+### Cloud Native Backend - Polar Bookshop
 
 This is a cloud-native microservices backend for the fictional Polar Bookshop application, inspired by the book Cloud Native Spring in Action. The system is built using Spring Boot, PostgreSQL, Redis, RabbitMQ, and Git-based centralized configuration, following best practices in microservice architecture.
 
